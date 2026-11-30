@@ -13,6 +13,12 @@ pygame.init()
 #he_screen = pygame.display.set_mode(HE_SIZE)
 screen = pygame.display.set_mode(HE_SIZE)
 
+#sound for laser
+pygame.mixer.init()
+zap = pygame.mixer.Sound('Laser blast sound.mp3')
+
+#song playing in the background
+song = pygame.mixer.Sound('stupid song.mp3')
 #backgorunds
 h_bg = Background(TS)
 h_bg.home_bg(HE_SIZE)
@@ -42,6 +48,7 @@ lasers = [] #keeping track of how many laser we have
 #loop
 running = True  
 while running:
+    song.play()
     home = True
     main = False
     end = False
@@ -85,6 +92,7 @@ while running:
             #laser shooting
             elif e.type==pygame.MOUSEBUTTONDOWN: #change to space bar???
                 if e.button==True:
+                    zap.play()
                     lasers.append(Laser(bunny.x,bunny.y))
                 
             if hit_bunny: #you need to add a health bar
