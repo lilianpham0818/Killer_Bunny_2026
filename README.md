@@ -34,5 +34,7 @@ Make sure to click the space bar to start the game...
 9. Terminator: Black Dots track to move towards player (4)
 10. Fancy Fonts: found font online (1)
 11. The Walls Are Hard: the Bunny is confined by the trees (platforms, walls, etc) (4)
-12. Muzak: Stupid Song by Olivia Rodrigo on repeat for 1 hour (2)
+12. Muzak: Jealous by Nick Jonas (2)
 13. Main Menu: Start and End (3)
+
+## TOTAL: 34
