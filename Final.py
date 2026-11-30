@@ -16,9 +16,10 @@ screen = pygame.display.set_mode(HE_SIZE)
 #sound for laser
 pygame.mixer.init()
 zap = pygame.mixer.Sound('Laser blast sound.mp3')
+clock=pygame.time.Clock()
 
 #song playing in the background
-song = pygame.mixer.Sound('stupid song.mp3')
+song = pygame.mixer.Sound('Jealous.mp3')
 
 #backgorunds
 h_bg = Background(TS)
@@ -139,11 +140,12 @@ while running:
             l.draw(screen)
         
         #show score
-        show_score = Font(75,25,f'CURRENT SCORE:{score}',20)
+        show_score = Font(65,40,f'SCORE:{score}',20)
         show_score.draw(screen)
 
         #flip
         pygame.display.flip()
+        clock.tick(60)
         
             
     #end
@@ -171,6 +173,7 @@ while running:
                     end = False
                     home = True
                     song.stop()
+                    level.next_level()
             
 
 pygame.quit()   

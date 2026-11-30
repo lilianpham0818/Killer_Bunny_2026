@@ -37,14 +37,14 @@ class Bad(pygame.sprite.Sprite):
         self.y=randint(32, 208)
         self.rect=self.image.get_rect(center=(self.x,self.y))
         
-        self.speed = 0.002 #as the level goes up, the speed of the bad is faster
+        self.speed = 0.1 #as the level goes up, the speed of the bad is faster
         self.dead = False
     
     def hit(self):
         self.dead = True
 
     def update(self,b_x,b_y):
-        self.speed = 0.002 * self.level
+        self.speed = 0.1* self.level
         if self.dead:
             self.kill()
             return
@@ -66,7 +66,7 @@ class Bad(pygame.sprite.Sprite):
         self.rect.center = (self.x, self.y)     
         
 class Laser:
-    def __init__(self,x,y,speed=0.5):
+    def __init__(self,x,y,speed=6):
         self.ASSETS = Path(r"images")
         
         #vars
@@ -111,7 +111,7 @@ class Bunny(pygame.sprite.Sprite):
         self.turned = False
         
         self.rect = self.image.get_rect(center=(self.x, self.y))
-        self.speed = 1000 #hard code tiles size
+        self.speed = 0.1 #hard code tiles size
         
     def draw(self,screen):
         #self.rect.center = (self.x,self.y)
@@ -121,20 +121,20 @@ class Bunny(pygame.sprite.Sprite):
         key = pygame.key.get_pressed()
         
         if key[pygame.K_UP]:
-            self.y -=0.01
+            self.y -=1
             self.image.blit(self.r_b,(0,0))
             
         if key[pygame.K_DOWN]:
-            self.y +=0.01
+            self.y +=1
             self.image.blit(self.r_b,(0,0))
             
         if key[pygame.K_LEFT]:
-            self.x -= 0.01
+            self.x -= 1
             self.image = pygame.transform.flip(self.r_b, True, False)
             self.turned = True
 
         if key[pygame.K_RIGHT]:
-            self.x += 0.01
+            self.x += 1
             self.image = self.r_b
             self.turned = False
             
