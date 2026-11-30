@@ -4,7 +4,7 @@ from random import randint
 from math import atan2,sin,cos
 
 class Level():
-    def __init__(self):
+    def __init__(self,score):
         self.level_num = 1 #start at first level
         self.score = 0
         self.bad_group = pygame.sprite.Group()
@@ -22,9 +22,8 @@ class Level():
         self.level_num += 1
         self.start_level()
         
-#     def score_tracter(self):
-    
-#     def high_score(self):
+    def update_score(self):
+        self.score = score
         
         
 class Bad(pygame.sprite.Sprite):
@@ -38,14 +37,14 @@ class Bad(pygame.sprite.Sprite):
         self.y=randint(32, 208)
         self.rect=self.image.get_rect(center=(self.x,self.y))
         
-        self.speed = 0.001 #as the level goes up, the speed of the bad is faster
+        self.speed = 0.002 #as the level goes up, the speed of the bad is faster
         self.dead = False
     
     def hit(self):
         self.dead = True
 
     def update(self,b_x,b_y):
-        self.speed = 0.001 * self.level
+        self.speed = 0.002 * self.level
         if self.dead:
             self.kill()
             return
@@ -112,7 +111,7 @@ class Bunny(pygame.sprite.Sprite):
         self.turned = False
         
         self.rect = self.image.get_rect(center=(self.x, self.y))
-        self.speed = 16 #hard code tiles size
+        self.speed = 1000 #hard code tiles size
         
     def draw(self,screen):
         #self.rect.center = (self.x,self.y)
