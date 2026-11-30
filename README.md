@@ -5,6 +5,7 @@ In this game you play as a blue bunny. Your goal is to kill all the Black Dots t
 
 ### HOME SCREEN:
 ![screen shot of game](home_screen.png)
+
 Make sure to click the space bar to start the game...
 
 ### MAIN GAME:
