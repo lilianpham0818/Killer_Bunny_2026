@@ -4,12 +4,12 @@
 In this game you play as a blue bunny. Your goal is to kill all the Black Dots to progress onto the next level. Each level the Black Dots gets faster. Kill these will gain you 200 points. You want to get the highest score!
 
 ### HOME SCREEN:
-![screen shot of game](home_screen.png)
+![screen shot of game](home_screen2.png)
 
 Make sure to click the space bar to start the game...
 
 ### MAIN GAME:
-![screen shot of game](game_play.png)
+![screen shot of game](game2.png)
 
 ### How to Play:
 1. Clone this repository
