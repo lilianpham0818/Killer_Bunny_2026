@@ -173,6 +173,8 @@ while running:
                     end = False
                     home = True
                     song.stop()
+                    score = 0
+                    level.bad_group.empty() #sprite.Group.empty()
                     level.next_level()
             
 
