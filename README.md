@@ -16,9 +16,9 @@ Make sure to click the space bar to start the game...
 2. Install `pygame-ce` with `pip install pygame-ce`
 3. run game.py, `python3 game.py`
 ---
-1. Click the space button to start the game
+1. Click the enter button to start the game
 2. Use the arrow keys to move around 
-3. Click the mouse pad to shoot, the gun will only shoot in the direction of where the bunny is facing!
+3. Click the mouse pad to shoot (make sure the mouse is on the game screen), the gun will only shoot in the direction of where the bunny is facing!
 4. Avoid all the Black Dots 
 
 ---
